@@ -14,3 +14,8 @@
 ### Git и GitHub
 
 - [Learn Git Branching](https://learngitbranching.js.org/?locale=ru_RU) — интерактивный тренажёр по Git: от первых коммитов и веток до слияний и перебазирования (rebase). Настоятельно рекомендую пройти, чтобы понять, как работать с историей проекта.
+
+### Ссылки на ИИ чат-ботов с бесплатными лимитами
+Для работы ресурсов нужен виртуальный переезд в Нидерланды
+ - [AIstudioGemini](https://aistudio.google.com/) 
+ - [Gemini](https://gemini.google.com/) 
